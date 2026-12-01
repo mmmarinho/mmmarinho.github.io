@@ -153,13 +153,13 @@ UTokyo
 - Dr Juan José Quiroz Omaña ([RAM24](http://doi.org/10.1109/MRA.2023.3336472))
 
 **PhD**
-- (ongoing) Hung-Ching Lin ([ICRA24](http://doi.org/10.1109/ICRA57147.2024.10610663))
+- (ongoing) Hung-Ching Huang (formerly Lin) ([ICRA24](http://doi.org/10.1109/ICRA57147.2024.10610663))
 - Enduo Zhao ([IROS23](http://doi.org/10.1109/IROS55552.2023.10341693) and [T-ASE25](https://ieeexplore.ieee.org/document/11234913))
 - Yuki Koyama ([T-MRB22](http://doi.org/10.1109/TMRB.2022.3147033), [ICRA23](http://doi.org/10.1109/ICRA48891.2023.10160795), and [IJMRCAS25](http://doi.org/10.1002/rcs.70040)).
 
 **MSc**
 - Jiawei Zhao
-- Hung-Ching Lin
+- Hung-Ching Huang (formerly Lin)
 - Risa Oikawa ([JMRCAS23](http://doi.org/10.1002/rcs.2476))
 - Hisashi Ishida ([RAL20](http://doi.org/10.1109/LRA.2019.2963642))
 - Masakazu Yoshimura ([ICRA20](http://doi.org/10.1109/ICRA40945.2020.9196779) and [IROS21](http://doi.org/10.1109/IROS51168.2021.9636404))
